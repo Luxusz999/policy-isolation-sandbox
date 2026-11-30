@@ -1,0 +1,6 @@
+{
+  "grants": [
+    { "subject": "reporting-worker", "action": "read", "resource": "metrics:daily" },
+    { "subject": "release-bot", "action": "publish", "resource": "artifact:staging" }
+  ]
+}
